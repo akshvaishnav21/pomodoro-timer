@@ -40,7 +40,7 @@ export function TaskForm() {
         <button
           type="submit"
           disabled={!name.trim()}
-          className="px-4 py-2 text-sm rounded-lg bg-red-500 text-white font-medium hover:bg-red-600 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+          className="px-4 py-2 text-sm rounded-lg bg-red-500 dark:bg-red-400 text-white font-medium hover:bg-red-600 dark:hover:bg-red-500 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
           Add
         </button>

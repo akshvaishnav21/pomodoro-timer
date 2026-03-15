@@ -41,7 +41,7 @@ export function TimerControls() {
 
       <button
         onClick={handleStartPause}
-        className="flex items-center gap-2 px-8 py-3 rounded-full text-white font-semibold text-lg shadow-lg hover:opacity-90 active:scale-95 transition-all"
+        className="flex items-center gap-2 px-8 py-3 rounded-full text-white font-semibold text-lg shadow-lg hover:opacity-90 active:scale-95 transition-[opacity,transform]"
         style={{ backgroundColor: color }}
         title={isRunning ? 'Pause (Space)' : 'Start (Space)'}
         aria-label={isRunning ? 'Pause timer' : 'Start timer'}

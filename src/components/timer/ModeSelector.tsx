@@ -22,7 +22,7 @@ export function ModeSelector() {
           <button
             key={mode}
             onClick={() => handleSelect(mode)}
-            className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all ${
+            className={`px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap ${
               isActive
                 ? 'text-white shadow-sm'
                 : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'
